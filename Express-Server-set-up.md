@@ -1,6 +1,5 @@
 ```
 /************ packages ***************/
-var logger      = require('morgan');
 var express     = require('express');
 var hbs         = require('hbs');
 var bodyParser = require('body-parser');
