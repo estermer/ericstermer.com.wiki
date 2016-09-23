@@ -15,7 +15,7 @@ At the top add express, router, and any outside data store files:
 ```
 var express = require('express');
 var router = express.Router();
-var data = require('./data.js');
+var data = require('../data.js'); <<note the double ..
 ```
 
 and at the bottom:
