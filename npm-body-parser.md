@@ -1,5 +1,8 @@
 # Body Parser 
-is a middleware to translate the request.body of server POST route to turn into JSON format.
+is a middleware to translate the request.body of server POST route to turn into an Object.
+It does this by looking at a request, checking if it has a 'body', and turns the body into
+an object and adds it to a key called 'body' that can be accessed by don notation on the 
+request object.
 
 for example: 
 ```
