@@ -10,10 +10,13 @@ and create a js file in it.
 
 in the js file you will copy and paste all relevant routes into it.
 
-At the top add:
+At the top add express, router, and any outside data store files:
 
-```var express = require('express');
-var router = express.Router();```
+```
+var express = require('express');
+var router = express.Router();
+var data = require('./data.js');
+```
 
 and at the bottom:
 
