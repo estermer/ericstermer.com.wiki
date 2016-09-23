@@ -22,6 +22,8 @@ and at the bottom:
 
 `module.exports = router;`
 
+Then change all your instances of `app` to `router`.
+
 In your server you need to require the file in controllers folder:
 
 `var exampleController = require('./controllers/example.js');`
